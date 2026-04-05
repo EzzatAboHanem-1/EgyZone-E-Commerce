@@ -1,0 +1,1017 @@
+{
+"All": {
+  "products": [
+    {
+      "id": 1,
+      "name": "Galaxy S24",
+      "category": "Electronics",
+      "subcategory": "Mobile Phones",
+      "price": 18000.00,
+      "rating": 4.7,
+      "images": [
+          {
+            "url": "/images/S24-Color-Onyx_Black_MO.jpg",
+            "semanticLabel": "Galaxy S24 front view"
+          },
+          {
+            "url": "/images/Samsung-Galaxy-S24-FE.jpg",
+            "semanticLabel": "Galaxy S24 front view"
+          },
+          {
+            "url": "/images/Samsung-Galaxy-S24-256GB-US-Version-Unlocked-Android-Smartphone-with-50MP-Camera-8K-Video-Long-Battery-Marble-Gray_c70f133f-968b-459c-ad11-bef1e287b7ea.db451ef78808754c12262de42fb341c6.jpeg",
+            "semanticLabel": "Galaxy S24 front view"
+          },
+                      {
+              "url": "/images/Apple-iPhone-15-Pro-Hero-Gear.jpg",
+              "semanticLabel": "iPhone 15 front view"
+            },
+            {
+              "url": "/images/iPhone-15-Pro-Lineup-Feature.jpg",
+              "semanticLabel": "iPhone 15 front view"
+            },
+                        {
+              "url": "/images/DellInspiron145441-1d3979757c25463b9e53c045f90fd3db.png",
+              "semanticLabel": "Dell XPS 13 front view"
+            },
+                        {
+              "url": "/images/Sony_WH1000XM4_feature.jpg",
+              "semanticLabel": "Sony WH-1000XM5 headphones"
+            },
+                        {
+              "url": "/images/usb-c-accessories-25.jpg",
+              "semanticLabel": "Anker USB-C Charger"
+            },
+            {
+            "url": "/images/71dzJXCHq6L._AC_UY350_.jpg",
+            "semanticLabel": "Men Casual Jacket front view"
+            },
+            {
+              "url": "/images/mano-mens-t-shirt-white27624_12378c0a-13fe-4ae7-898c-97937bbc2aae.jpg",
+              "semanticLabel": "Men T-Shirt front view"
+            },
+            {
+              "url": "/images/316m47WalWL._AC_SY1000_.jpg",
+              "semanticLabel": "Women Dress front view"
+            },
+            {
+              "url": "/images/JH01J_LS05_2021.png",
+              "semanticLabel": "Kids Hoodie front view"
+            },
+            {
+              "url": "/images/T_BT_753_BR_1_1080x.jpg",
+              "semanticLabel": "Leather Belt"
+            },
+            {
+            "url": "/images/sf801122-3.jpg",
+            "semanticLabel": "Modern Sofa"
+          }
+      ]
+    }]
+},
+  "Electronics": {
+    "products": [
+      {
+        "id": 1,
+        "name": "Galaxy S24",
+        "category": "Electronics",
+        "subcategory": "Mobile Phones",
+        "price": 18000.00,
+        "rating": 4.7,
+        "images": [
+          {
+            "url": "/images/S24-Color-Onyx_Black_MO.jpg",
+            "semanticLabel": "Galaxy S24 front view"
+          },
+          {
+            "url": "/images/Samsung-Galaxy-S24-FE.jpg",
+            "semanticLabel": "Galaxy S24 front view"
+          },
+          {
+            "url": "/images/Samsung-Galaxy-S24-256GB-US-Version-Unlocked-Android-Smartphone-with-50MP-Camera-8K-Video-Long-Battery-Marble-Gray_c70f133f-968b-459c-ad11-bef1e287b7ea.db451ef78808754c12262de42fb341c6.jpeg",
+            "semanticLabel": "Galaxy S24 front view"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Mobile Phones": [
+        {
+          "id": 2,
+          "name": "iPhone 15",
+          "category": "Electronics",
+          "subcategory": "Mobile Phones",
+          "price": 20000.00,
+          "rating": 4.8,
+          "images": [
+            {
+              "url": "/images/Apple-iPhone-15-Pro-Hero-Gear.jpg",
+              "semanticLabel": "iPhone 15 front view"
+            },
+            {
+              "url": "/images/iPhone-15-Pro-Lineup-Feature.jpg",
+              "semanticLabel": "iPhone 15 front view"
+            }
+          ]
+        }
+      ],
+      "Computers": [
+        {
+          "id": 3,
+          "name": "Dell XPS 13",
+          "category": "Electronics",
+          "subcategory": "Computers",
+          "price": 25000.00,
+          "rating": 4.6,
+          "images": [
+            {
+              "url": "/images/DellInspiron145441-1d3979757c25463b9e53c045f90fd3db.png",
+              "semanticLabel": "Dell XPS 13 front view"
+            }
+          ]
+        }
+      ],
+      "Audio & Video": [
+        {
+          "id": 4,
+          "name": "Sony Headphones WH-1000XM5",
+          "category": "Electronics",
+          "subcategory": "Audio & Video",
+          "price": 4000.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "/images/Sony_WH1000XM4_feature.jpg",
+              "semanticLabel": "Sony WH-1000XM5 headphones"
+            }
+          ]
+        }
+      ],
+      "Accessories": [
+        {
+          "id": 5,
+          "name": "Anker USB-C Charger",
+          "category": "Electronics",
+          "subcategory": "Accessories",
+          "price": 300.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "/images/usb-c-accessories-25.jpg",
+              "semanticLabel": "Anker USB-C Charger"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Fashion": {
+    "products": [
+      {
+        "id": 6,
+        "name": "Men Casual Jacket",
+        "category": "Fashion",
+        "subcategory": "Men",
+        "price": 1500.00,
+        "rating": 4.3,
+        "images": [
+          {
+            "url": "/images/71dzJXCHq6L._AC_UY350_.jpg",
+            "semanticLabel": "Men Casual Jacket front view"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Men": [
+        {
+          "id": 7,
+          "name": "Men T-Shirt",
+          "category": "Fashion",
+          "subcategory": "Men",
+          "price": 500.00,
+          "rating": 4.2,
+          "images": [
+            {
+              "url": "/images/mano-mens-t-shirt-white27624_12378c0a-13fe-4ae7-898c-97937bbc2aae.jpg",
+              "semanticLabel": "Men T-Shirt front view"
+            }
+          ]
+        }
+      ],
+      "Women": [
+        {
+          "id": 8,
+          "name": "Women Dress",
+          "category": "Fashion",
+          "subcategory": "Women",
+          "price": 1800.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "/images/316m47WalWL._AC_SY1000_.jpg",
+              "semanticLabel": "Women Dress front view"
+            }
+          ]
+        }
+      ],
+      "Kids": [
+        {
+          "id": 9,
+          "name": "Kids Hoodie",
+          "category": "Fashion",
+          "subcategory": "Kids",
+          "price": 700.00,
+          "rating": 4.3,
+          "images": [
+            {
+              "url": "/images/JH01J_LS05_2021.png",
+              "semanticLabel": "Kids Hoodie front view"
+            }
+          ]
+        }
+      ],
+      "Accessories": [
+        {
+          "id": 10,
+          "name": "Leather Belt",
+          "category": "Fashion",
+          "subcategory": "Accessories",
+          "price": 350.00,
+          "rating": 4.2,
+          "images": [
+            {
+              "url": "/images/T_BT_753_BR_1_1080x.jpg",
+              "semanticLabel": "Leather Belt"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Home, Furniture & Kitchen": {
+    "products": [
+      {
+        "id": 11,
+        "name": "Modern Sofa",
+        "category": "Home, Furniture & Kitchen",
+        "subcategory": "Furniture",
+        "price": 5000.00,
+        "rating": 4.4,
+        "images": [
+          {
+            "url": "/images/sf801122-3.jpg",
+            "semanticLabel": "Modern Sofa"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Furniture": [
+        {
+          "id": 12,
+          "name": "Dining Table Set",
+          "category": "Home, Furniture & Kitchen",
+          "subcategory": "Furniture",
+          "price": 7000.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "/images/5-Piece-Dining-Table-Set-Modern-Kitchen-Sets-Chairs-4-White-Heavy-Duty-Wooden-Rectangular-Room-Set-Home-Kitchen-Living-Room-Restaurant-L868_d753c766-a903-44d9-b673-3740fd0bd77c.2fcfe41e4551e50d8bf296526be6744d.jpeg",
+              "semanticLabel": "Dining Table Set"
+            }
+          ]
+        }
+      ],
+      "Kitchen & Dining": [
+        {
+          "id": 13,
+          "name": "Electric Blender",
+          "category": "Home, Furniture & Kitchen",
+          "subcategory": "Kitchen & Dining",
+          "price": 1200.00,
+          "rating": 4.3,
+          "images": [
+            {
+              "url": "/images/612C-F6hKCL._AC_SL1500_.jpg",
+              "semanticLabel": "Electric Blender"
+            }
+          ]
+        }
+      ],
+      "Home Decor": [
+        {
+          "id": 14,
+          "name": "Wall Art Painting",
+          "category": "Home, Furniture & Kitchen",
+          "subcategory": "Home Decor",
+          "price": 900.00,
+          "rating": 4.2,
+          "images": [
+            {
+              "url": "/images/CF697-1-2-3-2.jpg",
+              "semanticLabel": "Wall Art Painting"
+            }
+          ]
+        }
+      ],
+      "Home Improvement": [
+        {
+          "id": 15,
+          "name": "LED Ceiling Light",
+          "category": "Home, Furniture & Kitchen",
+          "subcategory": "Home Improvement",
+          "price": 600.00,
+          "rating": 4.3,
+          "images": [
+            {
+              "url": "/images/8603002.jpg",
+              "semanticLabel": "LED Ceiling Light"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Beauty & Personal Care": {
+    "products": [
+      {
+        "id": 16,
+        "name": "Makeup Kit",
+        "category": "Beauty & Personal Care",
+        "subcategory": "Makeup",
+        "price": 1200.00,
+        "rating": 4.5,
+        "images": [
+          {
+            "url": "/images/BEST-FOUNDATION-SUB-9745-2x1-1.jpg",
+            "semanticLabel": "Makeup Kit"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Makeup": [
+        {
+          "id": 17,
+          "name": "Lipstick Set",
+          "category": "Beauty & Personal Care",
+          "subcategory": "Makeup",
+          "price": 300.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "/images/360_F_533574640_yn5N7owRVh8677uTycfP7WsEirRUNU6Q.jpg",
+              "semanticLabel": "Lipstick Set"
+            }
+          ]
+        }
+      ],
+      "Skincare": [
+        {
+          "id": 18,
+          "name": "Moisturizer Cream",
+          "category": "Beauty & Personal Care",
+          "subcategory": "Skincare",
+          "price": 450.00,
+          "rating": 4.6,
+          "images": [
+            {
+              "url": "/images/VECream-11.jpg",
+              "semanticLabel": "Moisturizer Cream"
+            }
+          ]
+        }
+      ],
+      "Haircare": [
+        {
+          "id": 19,
+          "name": "Shampoo Set",
+          "category": "Beauty & Personal Care",
+          "subcategory": "Haircare",
+          "price": 250.00,
+          "rating": 4.3,
+          "images": [
+            {
+              "url": "/images/50-vitamin-c-e-super-bright-waterlight-for-even-toned-glowing-original-imahanwg2b4gbdra.jpeg",
+              "semanticLabel": "Shampoo Set"
+            }
+          ]
+        }
+      ],
+      "Grooming": [
+        {
+          "id": 20,
+          "name": "Beard Trimmer",
+          "category": "Beauty & Personal Care",
+          "subcategory": "Grooming",
+          "price": 700.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "/images/beard_trimmer.jpg",
+              "semanticLabel": "Beard Trimmer"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Grocery & Essentials": {
+    "products": [
+      {
+        "id": 21,
+        "name": "Organic Milk",
+        "category": "Grocery & Essentials",
+        "subcategory": "Food & Beverages",
+        "price": 150.00,
+        "rating": 4.5,
+        "images": [
+          {
+            "url": "/images/milk.jpg",
+            "semanticLabel": "Organic Milk"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Food & Beverages": [
+        {
+          "id": 22,
+          "name": "Organic Eggs",
+          "category": "Grocery & Essentials",
+          "subcategory": "Food & Beverages",
+          "price": 100.00,
+          "rating": 4.6,
+          "images": [
+            {
+              "url": "assets/images/grocery/eggs.jpeg",
+              "semanticLabel": "Organic Eggs"
+            }
+          ]
+        }
+      ],
+      "Household Supplies": [
+        {
+          "id": 23,
+          "name": "Detergent Powder",
+          "category": "Grocery & Essentials",
+          "subcategory": "Household Supplies",
+          "price": 200.00,
+          "rating": 4.3,
+          "images": [
+            {
+              "url": "assets/images/grocery/detergent.jpeg",
+              "semanticLabel": "Detergent Powder"
+            }
+          ]
+        }
+      ],
+      "Cleaning Products": [
+        {
+          "id": 24,
+          "name": "Glass Cleaner",
+          "category": "Grocery & Essentials",
+          "subcategory": "Cleaning Products",
+          "price": 120.00,
+          "rating": 4.2,
+          "images": [
+            {
+              "url": "assets/images/grocery/glass_cleaner.jpeg",
+              "semanticLabel": "Glass Cleaner"
+            }
+          ]
+        }
+      ],
+      "Baby Care": [
+        {
+          "id": 25,
+          "name": "Baby Diapers",
+          "category": "Grocery & Essentials",
+          "subcategory": "Baby Care",
+          "price": 300.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "assets/images/grocery/baby_diapers.jpeg",
+              "semanticLabel": "Baby Diapers"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Health & Fitness": {
+    "products": [
+      {
+        "id": 26,
+        "name": "Treadmill 3000",
+        "category": "Health & Fitness",
+        "subcategory": "Fitness Equipment",
+        "price": 20000.00,
+        "rating": 4.6,
+        "images": [
+          {
+            "url": "assets/images/fitness/treadmill.jpeg",
+            "semanticLabel": "Treadmill 3000"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Fitness Equipment": [
+        {
+          "id": 27,
+          "name": "Dumbbell Set",
+          "category": "Health & Fitness",
+          "subcategory": "Fitness Equipment",
+          "price": 1200.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/fitness/dumbbells.jpeg",
+              "semanticLabel": "Dumbbell Set"
+            }
+          ]
+        }
+      ],
+      "Supplements": [
+        {
+          "id": 28,
+          "name": "Protein Powder",
+          "category": "Health & Fitness",
+          "subcategory": "Supplements",
+          "price": 900.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "assets/images/fitness/protein_powder.jpeg",
+              "semanticLabel": "Protein Powder"
+            }
+          ]
+        }
+      ],
+      "Medical Supplies": [
+        {
+          "id": 29,
+          "name": "First Aid Kit",
+          "category": "Health & Fitness",
+          "subcategory": "Medical Supplies",
+          "price": 350.00,
+          "rating": 4.3,
+          "images": [
+            {
+              "url": "assets/images/fitness/first_aid.jpeg",
+              "semanticLabel": "First Aid Kit"
+            }
+          ]
+        }
+      ],
+      "Wellness": [
+        {
+          "id": 30,
+          "name": "Yoga Mat",
+          "category": "Health & Fitness",
+          "subcategory": "Wellness",
+          "price": 250.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/fitness/yoga_mat.jpeg",
+              "semanticLabel": "Yoga Mat"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Books & Office": {
+    "products": [
+      {
+        "id": 31,
+        "name": "Clean Code Book",
+        "category": "Books & Office",
+        "subcategory": "Books",
+        "price": 450.00,
+        "rating": 4.9,
+        "images": [
+          {
+            "url": "assets/images/books/clean_code.jpeg",
+            "semanticLabel": "Clean Code Book"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Books": [
+        {
+          "id": 32,
+          "name": "Design Patterns Book",
+          "category": "Books & Office",
+          "subcategory": "Books",
+          "price": 550.00,
+          "rating": 4.8,
+          "images": [
+            {
+              "url": "assets/images/books/design_patterns.jpeg",
+              "semanticLabel": "Design Patterns Book"
+            }
+          ]
+        }
+      ],
+      "Stationery": [
+        {
+          "id": 33,
+          "name": "Notebook Set",
+          "category": "Books & Office",
+          "subcategory": "Stationery",
+          "price": 150.00,
+          "rating": 4.3,
+          "images": [
+            {
+              "url": "assets/images/office/notebooks.jpeg",
+              "semanticLabel": "Notebook Set"
+            }
+          ]
+        }
+      ],
+      "Office Supplies": [
+        {
+          "id": 34,
+          "name": "Stapler",
+          "category": "Books & Office",
+          "subcategory": "Office Supplies",
+          "price": 120.00,
+          "rating": 4.2,
+          "images": [
+            {
+              "url": "assets/images/office/stapler.jpeg",
+              "semanticLabel": "Stapler"
+            }
+          ]
+        }
+      ],
+      "Educational": [
+        {
+          "id": 35,
+          "name": "Math Workbooks",
+          "category": "Books & Office",
+          "subcategory": "Educational",
+          "price": 200.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "assets/images/office/math_workbook.jpeg",
+              "semanticLabel": "Math Workbooks"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Toys & Baby": {
+    "products": [
+      {
+        "id": 36,
+        "name": "Lego Set",
+        "category": "Toys & Baby",
+        "subcategory": "Toys",
+        "price": 1200.00,
+        "rating": 4.6,
+        "images": [
+          {
+            "url": "assets/images/toys/lego_set.jpeg",
+            "semanticLabel": "Lego Set"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Toys": [
+        {
+          "id": 37,
+          "name": "Puzzle Game",
+          "category": "Toys & Baby",
+          "subcategory": "Toys",
+          "price": 350.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/toys/puzzle_game.jpeg",
+              "semanticLabel": "Puzzle Game"
+            }
+          ]
+        }
+      ],
+      "Games": [
+        {
+          "id": 38,
+          "name": "Chess Set",
+          "category": "Toys & Baby",
+          "subcategory": "Games",
+          "price": 400.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "assets/images/toys/chess_set.jpeg",
+              "semanticLabel": "Chess Set"
+            }
+          ]
+        }
+      ],
+      "Baby Products": [
+        {
+          "id": 39,
+          "name": "Baby Stroller",
+          "category": "Toys & Baby",
+          "subcategory": "Baby Products",
+          "price": 3000.00,
+          "rating": 4.6,
+          "images": [
+            {
+              "url": "assets/images/baby/stroller.jpeg",
+              "semanticLabel": "Baby Stroller"
+            }
+          ]
+        }
+      ],
+      "Educational": [
+        {
+          "id": 40,
+          "name": "Learning Tablet",
+          "category": "Toys & Baby",
+          "subcategory": "Educational",
+          "price": 1500.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/baby/learning_tablet.jpeg",
+              "semanticLabel": "Learning Tablet"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Automotive & Tools": {
+    "products": [
+      {
+        "id": 41,
+        "name": "Car Seat Cover",
+        "category": "Automotive & Tools",
+        "subcategory": "Car Accessories",
+        "price": 600.00,
+        "rating": 4.3,
+        "images": [
+          {
+            "url": "assets/images/automotive/seat_cover.jpeg",
+            "semanticLabel": "Car Seat Cover"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Car Accessories": [
+        {
+          "id": 42,
+          "name": "GPS Navigator",
+          "category": "Automotive & Tools",
+          "subcategory": "Car Accessories",
+          "price": 1500.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "assets/images/automotive/gps.jpeg",
+              "semanticLabel": "GPS Navigator"
+            }
+          ]
+        }
+      ],
+      "Motorcycle Accessories": [
+        {
+          "id": 43,
+          "name": "Motorcycle Helmet",
+          "category": "Automotive & Tools",
+          "subcategory": "Motorcycle Accessories",
+          "price": 800.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/automotive/helmet.jpeg",
+              "semanticLabel": "Motorcycle Helmet"
+            }
+          ]
+        }
+      ],
+      "Tools": [
+        {
+          "id": 44,
+          "name": "Tool Set",
+          "category": "Automotive & Tools",
+          "subcategory": "Tools",
+          "price": 1200.00,
+          "rating": 4.6,
+          "images": [
+            {
+              "url": "assets/images/tools/tool_set.jpeg",
+              "semanticLabel": "Tool Set"
+            }
+          ]
+        }
+      ],
+      "Spare Parts": [
+        {
+          "id": 45,
+          "name": "Car Brake Pads",
+          "category": "Automotive & Tools",
+          "subcategory": "Spare Parts",
+          "price": 500.00,
+          "rating": 4.3,
+          "images": [
+            {
+              "url": "assets/images/automotive/brake_pads.jpeg",
+              "semanticLabel": "Car Brake Pads"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Sports & Outdoor": {
+    "products": [
+      {
+        "id": 46,
+        "name": "Football",
+        "category": "Sports & Outdoor",
+        "subcategory": "Sports Equipment",
+        "price": 400.00,
+        "rating": 4.5,
+        "images": [
+          {
+            "url": "assets/images/sports/football.jpeg",
+            "semanticLabel": "Football"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Sports Equipment": [
+        {
+          "id": 47,
+          "name": "Basketball",
+          "category": "Sports & Outdoor",
+          "subcategory": "Sports Equipment",
+          "price": 350.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "assets/images/sports/basketball.jpeg",
+              "semanticLabel": "Basketball"
+            }
+          ]
+        }
+      ],
+      "Outdoor Gear": [
+        {
+          "id": 48,
+          "name": "Tent 4-Person",
+          "category": "Sports & Outdoor",
+          "subcategory": "Outdoor Gear",
+          "price": 1500.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/outdoor/tent.jpeg",
+              "semanticLabel": "Tent 4-Person"
+            }
+          ]
+        }
+      ],
+      "Camping & Hiking": [
+        {
+          "id": 49,
+          "name": "Sleeping Bag",
+          "category": "Sports & Outdoor",
+          "subcategory": "Camping & Hiking",
+          "price": 800.00,
+          "rating": 4.4,
+          "images": [
+            {
+              "url": "assets/images/outdoor/sleeping_bag.jpeg",
+              "semanticLabel": "Sleeping Bag"
+            }
+          ]
+        }
+      ],
+      "Cycling": [
+        {
+          "id": 50,
+          "name": "Mountain Bike",
+          "category": "Sports & Outdoor",
+          "subcategory": "Cycling",
+          "price": 12000.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/sports/mountain_bike.jpeg",
+              "semanticLabel": "Mountain Bike"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  "Digital Products": {
+    "products": [
+      {
+        "id": 51,
+        "name": "Amazon Gift Card",
+        "category": "Digital Products",
+        "subcategory": "Gift Cards",
+        "price": 500.00,
+        "rating": 4.6,
+        "images": [
+          {
+            "url": "assets/images/digital/gift_card.jpeg",
+            "semanticLabel": "Amazon Gift Card"
+          }
+        ]
+      }
+    ],
+    "sub": {
+      "Gift Cards": [
+        {
+          "id": 52,
+          "name": "iTunes Gift Card",
+          "category": "Digital Products",
+          "subcategory": "Gift Cards",
+          "price": 300.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/digital/itunes_card.jpeg",
+              "semanticLabel": "iTunes Gift Card"
+            }
+          ]
+        }
+      ],
+      "Software": [
+        {
+          "id": 53,
+          "name": "Photoshop License",
+          "category": "Digital Products",
+          "subcategory": "Software",
+          "price": 1800.00,
+          "rating": 4.6,
+          "images": [
+            {
+              "url": "assets/images/digital/photoshop.jpeg",
+              "semanticLabel": "Photoshop License"
+            }
+          ]
+        }
+      ],
+      "Subscriptions": [
+        {
+          "id": 54,
+          "name": "Netflix Subscription",
+          "category": "Digital Products",
+          "subcategory": "Subscriptions",
+          "price": 250.00,
+          "rating": 4.5,
+          "images": [
+            {
+              "url": "assets/images/digital/netflix.jpeg",
+              "semanticLabel": "Netflix Subscription"
+            }
+          ]
+        }
+      ],
+      "E-books": [
+        {
+          "id": 55,
+          "name": "Learn React E-book",
+          "category": "Digital Products",
+          "subcategory": "E-books",
+          "price": 120.00,
+          "rating": 4.6,
+          "images": [
+            {
+              "url": "assets/images/digital/react_ebook.jpeg",
+              "semanticLabel": "Learn React E-book"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
