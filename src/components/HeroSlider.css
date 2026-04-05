@@ -1,0 +1,35 @@
+.SliderContainer {
+    width: 70%;
+    height: 400px;
+    margin: 40px auto 0;
+    position: relative;
+    background-color: transparent;
+    padding: 15px;
+
+}
+.slick {
+    border-radius: 20px;
+    overflow: hidden;
+}
+.SliderImg {
+    width: 100% !important;
+    height: 400px;
+    border-radius: 20px;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.info {
+    position: absolute;
+    z-index: 10;
+    bottom: 4%;
+    left: 6%;
+}
+.info h2 {
+    color: white;
+}
+.info p {
+    color: rgba(242, 239, 239, 0.789);
+    font-size: 18px;
+    font-weight: 400;
+}
